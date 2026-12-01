@@ -115,7 +115,7 @@ app.add_middleware(
 async def root():
     """API root endpoint."""
     return {
-        "message": "Welcome to TaskFlow API",
+        "message": "Welcome to TaskFlow API - déployé automatiquement !",
         "version": "1.0.0",
         "docs": "/docs"
     }
