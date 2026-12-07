@@ -1,4 +1,4 @@
-# 🚀 EDL Starter - Code de Démarrage
+# 🚀 EDL Starter - Code de Démarrage :
 
 Bienvenue dans le code de démarrage pour les ateliers d'Environnement de Développement Logiciel (EDL) !
 
